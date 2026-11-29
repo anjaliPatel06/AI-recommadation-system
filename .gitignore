@@ -2,4 +2,11 @@ venv/
 __pycache__/
 *.pyc
 
+# Environment & secret files
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
 
